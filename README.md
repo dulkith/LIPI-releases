@@ -10,6 +10,7 @@ Public release downloads for **LIPI**, a Sinhala typing desktop app.
 
 ### macOS (Apple Silicon)
 - **DMG (latest):** [LIPI-macOS-arm64.dmg](https://github.com/dulkith/LIPI-releases/releases/latest/download/LIPI-macOS-arm64.dmg)
+- **TAR.GZ:** [LIPI-macOS-arm64.tar.gz](https://github.com/dulkith/LIPI-releases/releases/latest/download/LIPI-macOS-arm64.tar.gz)
 
 ### Chrome Extension (Voice Bridge)
 - **ZIP (latest):** [lipi-chrome-voice-bridge.zip](https://github.com/dulkith/LIPI-releases/releases/latest/download/lipi-chrome-voice-bridge.zip)
