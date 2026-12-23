@@ -2,6 +2,8 @@
 
 Public release downloads for **LIPI**, a Sinhala typing desktop app.
 
+**Website:** https://lipilk.vercel.app
+
 ![LIPI Banner](images/banner.png)
 
 ## Download
