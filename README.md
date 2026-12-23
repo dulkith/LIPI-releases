@@ -23,6 +23,15 @@ All releases: https://github.com/dulkith/LIPI-releases/releases
 4. If macOS blocks the app, allow it from Privacy & Security
 5. Grant Accessibility/Input Monitoring permissions when prompted
 
+### If you see “LIPI is damaged and can’t be opened”
+This can happen for unsigned apps downloaded from the internet (Gatekeeper quarantine). Run:
+
+```bash
+xattr -dr com.apple.quarantine /Applications/LIPI.app
+```
+
+Then open LIPI again.
+
 ## App
 
 ![LIPI App UI](images/app-ui.png)
