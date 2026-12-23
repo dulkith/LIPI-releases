@@ -2,6 +2,8 @@
 
 Public release downloads for **LIPI**, a Sinhala typing desktop app.
 
+![LIPI Banner](images/banner.png)
+
 ## Download
 
 ### macOS (Apple Silicon)
@@ -15,6 +17,10 @@ All releases: https://github.com/dulkith/LIPI-releases/releases
 3. Open LIPI
 4. If macOS blocks the app, allow it from Privacy & Security
 5. Grant Accessibility/Input Monitoring permissions when prompted
+
+## App
+
+![LIPI App UI](images/app-ui.png)
 
 ## Features
 - Singlish & Wijesekara typing
