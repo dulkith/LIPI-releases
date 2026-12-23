@@ -1,0 +1,30 @@
+# LIPI (ලිපි) — Sinhala Typing App
+
+Public release downloads for **LIPI**, a Sinhala typing desktop app.
+
+## Download
+
+### macOS (Apple Silicon)
+- **DMG (latest):** [LIPI-macOS-arm64.dmg](https://github.com/dulkith/LIPI-releases/releases/latest/download/LIPI-macOS-arm64.dmg)
+
+All releases: https://github.com/dulkith/LIPI-releases/releases
+
+## Install (macOS)
+1. Download the `.dmg`
+2. Open it and drag **LIPI** to Applications
+3. Open LIPI
+4. If macOS blocks the app, allow it from Privacy & Security
+5. Grant Accessibility/Input Monitoring permissions when prompted
+
+## Features
+- Singlish & Wijesekara typing
+- Unicode / FM Abhaya / ISI output
+- Voice typing (Sinhala/English) via Chrome extension bridge
+- On-screen keyboard button
+- Menu bar app
+
+## Developer
+Dulkith Bataduwa
+
+## License
+GPL-3.0-or-later
