@@ -17,6 +17,13 @@ Public release downloads for **LIPI**, a Sinhala typing desktop app.
 
 All releases: https://github.com/dulkith/LIPI-releases/releases
 
+## Install Guides
+
+- macOS: [docs/INSTALL-macOS.md](docs/INSTALL-macOS.md)
+- Windows: [docs/INSTALL-Windows.md](docs/INSTALL-Windows.md)
+- Linux: [docs/INSTALL-Linux.md](docs/INSTALL-Linux.md)
+- Web guide (auto-detect OS): https://lipilk.vercel.app/install
+
 ## Install (macOS)
 
 1. Download the `.dmg`
@@ -39,13 +46,15 @@ All releases: https://github.com/dulkith/LIPI-releases/releases
 
 ![Open LIPI confirmation](images/install/macos-open-anyway.png)
 
-**4. Privacy & Security message** (after allowing, open the app again)
+**4. Accessibility Access (Events)**  
+If you see “LIPI would like to control this computer using accessibility features”, click **Open System Settings** and grant access.
 
-![Apple could not verify LIPI](images/install/macos-verify.png)
+![Accessibility Access Events](images/install/macos-verify.png)
 
-**5. If macOS blocks LIPI** (click **Done**, then use **Open Anyway** in Privacy & Security)
+**5. Enable Accessibility Access**  
+Enable **LIPI** in Privacy & Security settings. If macOS blocked the app before, click **Done** / **Open Anyway** in Privacy & Security, then open LIPI again.
 
-![LIPI blocked by macOS](images/install/macos-blocked.png)
+![Enable Accessibility Access](images/install/macos-blocked.png)
 
 ### If you see “LIPI is damaged and can’t be opened”
 
