@@ -27,13 +27,16 @@ All releases: https://github.com/dulkith/LIPI-releases/releases
 
 ### macOS security prompts (unsigned app)
 
-If you see this warning, click **Done** (or close it), then go to **System Settings → Privacy & Security** and click **Open Anyway**.
+**1. If macOS blocks LIPI**  
+If you see “LIPI Not Opened”, click **Done**, then go to **System Settings → Privacy & Security** and click **Open Anyway**.
 
 ![LIPI blocked by macOS](images/install/macos-blocked.png)
 
+**2. Privacy & Security message**
+
 ![Apple could not verify LIPI](images/install/macos-verify.png)
 
-Then macOS may ask one more confirmation. Click **Open Anyway**:
+**3. Confirm Open Anyway**
 
 ![Open LIPI confirmation](images/install/macos-open-anyway.png)
 
@@ -41,9 +44,11 @@ Then macOS may ask one more confirmation. Click **Open Anyway**:
 
 LIPI needs Accessibility permission to detect keyboard input and type Sinhala in other apps.
 
+**4. Permission prompt**
+
 ![Accessibility access prompt](images/install/macos-accessibility-prompt.png)
 
-Enable **LIPI** in **System Settings → Privacy & Security → Accessibility** (and Input Monitoring if asked):
+**5. Enable LIPI in Accessibility settings** (and Input Monitoring if requested). If typing still doesn’t work, remove old LIPI entries and add the one from `/Applications`.
 
 ![Accessibility settings](images/install/macos-accessibility-settings.png)
 
