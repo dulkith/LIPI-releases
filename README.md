@@ -84,11 +84,18 @@ After loading, open the extension and keep the LIPI bridge window open while usi
 ![LIPI App UI](images/app-ui.png)
 
 ## Features
-- Singlish & Wijesekara typing
-- Unicode / FM Abhaya / ISI output
-- Voice typing (Sinhala/English) via Chrome extension bridge
-- On-screen keyboard button
-- Menu bar app
+- **Singlish typing** — type phonetic English and get Sinhala in real time
+- **Wijesekara keyboard** — standard Sinhala keyboard layout support
+- **Unicode output** — works in modern apps and websites
+- **FM Abhaya output** — legacy font output for older documents/design tools
+- **ISI output** — legacy ISI font support
+- **Voice typing (Sinhala/English)** — Chrome extension bridge for speech-to-text
+- **Live voice overlay** — shows live transcript while voice typing
+- **On-screen keyboard** — quick reference while typing
+- **Shortcut keys** — toggle typing/input/output/voice quickly
+- **Status notifications** — optional top notifications for mode changes
+- **Menu bar / tray app** — lightweight desktop experience
+- **macOS supported now** — Windows and Linux releases coming soon
 
 ## Developer
 Dulkith Bataduwa
